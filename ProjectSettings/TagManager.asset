@@ -3,7 +3,14 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Anchor
+  - Key
+  - DoorKnob
+  - Ghost
+  - RightHand
+  - Crowbar
+  - Rake
   layers:
   - Default
   - TransparentFX
@@ -35,7 +42,7 @@ TagManager:
   - 
   - 
   - 
-  - 
+  - XR Simulation
   - 
   m_SortingLayers:
   - name: Default
