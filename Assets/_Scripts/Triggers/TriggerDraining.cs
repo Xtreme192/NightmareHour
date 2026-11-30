@@ -6,7 +6,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class TriggerDraining : MonoBehaviour
 {
-    public DrainWater drainWater;
+    public DrainPuzzleManager PuzzleManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,9 +20,11 @@ public class TriggerDraining : MonoBehaviour
     }
     public void OnSelectEntered()
     {
-        if (drainWater != null)
+        if (!PuzzleManager.debrisCleared)
         {
-            drainWater.StartDraining();
+            return;
         }
+        PuzzleManager.ActivateDrain();
+
     }
 }

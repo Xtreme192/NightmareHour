@@ -73,6 +73,7 @@ public class RakeInteraction : MonoBehaviour
 
         puzzleManager.ClearDebris();
 
+
         Debug.Log("Rake successfully cleared debris!");
     }
 }

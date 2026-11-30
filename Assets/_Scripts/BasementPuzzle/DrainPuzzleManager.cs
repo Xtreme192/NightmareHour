@@ -7,6 +7,8 @@ public class DrainPuzzleManager : MonoBehaviour
 
     public GameObject debrisObject;
 
+    public DrainWater drainWater;
+
     void Start()
     {
         
@@ -20,7 +22,7 @@ public class DrainPuzzleManager : MonoBehaviour
             ClearDebris();
         }
     }
-    void ClearDebris() {
+    public void ClearDebris() {
         if (debrisCleared) return;
 
         debrisCleared = true;
@@ -28,7 +30,11 @@ public class DrainPuzzleManager : MonoBehaviour
         debrisObject.SetActive(false);
     }
 
-    void ActivateDrain() {
+    public void ActivateDrain() {
+        if (!drainStarted) return;
+        if (!debrisCleared) return;
+        drainWater.StartDraining();
+        drainStarted = true;
         //Checks debris completion and activates existing drainage logic.
     }
 

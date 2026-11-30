@@ -11,6 +11,7 @@ TagManager:
   - RightHand
   - Crowbar
   - Rake
+  - DebrisZone
   layers:
   - Default
   - TransparentFX
