@@ -13,7 +13,7 @@ namespace _Scripts
         private XRGrabInteractable _grabInteractable;
         private AudioSource _doorAudio;
         private DoorLock _doorLock;
-        private bool _isInteracting;
+        public bool isInteracting;
         private bool _hasLock;
         private Transform _grabbingHand;
         private float _initialHandRotation;
@@ -41,12 +41,12 @@ namespace _Scripts
             _knobUnlockAngle = 35.0f;
             _doorClosedBias = 2.0f;
             
-            _isInteracting = false;
+            isInteracting = false;
         }
 
         private void Update()
         {
-            switch (_isInteracting)
+            switch (isInteracting)
             {
                 case true:
                     _knobCurrentTurnAngle = Mathf.DeltaAngle(_grabbingHand.transform.localEulerAngles.z,_initialHandRotation);
@@ -58,9 +58,9 @@ namespace _Scripts
                     break;
             }
         }
-        private void LatchBolt_Unlock()
+        public void LatchBolt_Unlock()
         {
-            if (_isInteracting && (Mathf.Abs(_knobCurrentTurnAngle) > Mathf.Abs(_knobUnlockAngle)))
+            if (isInteracting && (Mathf.Abs(_knobCurrentTurnAngle) > Mathf.Abs(_knobUnlockAngle)))
             {
                 _doorRigidbody.constraints = RigidbodyConstraints.None;
             }
@@ -86,14 +86,14 @@ namespace _Scripts
             _grabbingHand = args.interactorObject.transform.parent.transform;
             _initialHandRotation = _grabbingHand.transform.localEulerAngles.z;
             
-            _isInteracting = true;
+            isInteracting = true;
         }
 
         private void OnSelectExited(SelectExitEventArgs args)
         {
             _initialHandRotation = 0;
             _grabbingHand = null;
-            _isInteracting = false;
+            isInteracting = false;
             if(_doorAudio)
                 _doorAudio.Stop();
         }
