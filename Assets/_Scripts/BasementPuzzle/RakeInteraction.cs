@@ -32,7 +32,7 @@ public class RakeInteraction : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag(debrisZoneTag))
+        if (other.CompareTag(debrisZoneTag))
         {
             isInDebrisZone = true;
             puzzleManager.ClearDebris();
