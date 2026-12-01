@@ -21,7 +21,7 @@ public class DrainWater : MonoBehaviour
     IEnumerator DrainRoutine()
     {
         yield return StartCoroutine(LowerRoutine());
-        yield return StartCoroutine(ShrinkRoutine());
+       // yield return StartCoroutine(ShrinkRoutine());
         isDrained = true;
         draining = false;
     }
@@ -40,30 +40,31 @@ public class DrainWater : MonoBehaviour
         end.y = targetY;
         transform.localPosition = end;
     }
-// use gloabal scale
+    // use gloabal scale
 
-    IEnumerator ShrinkRoutine()
-    {
-        Vector3 startScale = transform.localScale;
-        Vector3 targetScale = Vector3.zero;
+    /* IEnumerator ShrinkRoutine()
+     {
+         Vector3 startScale = transform.localScale;
+         Vector3 targetScale = Vector3.zero;
 
-        float elapsed = 0f;
+         float elapsed = 0f;
 
-        while (elapsed < shrinkDuration)
-        {
-            elapsed += Time.deltaTime;
+         while (elapsed < shrinkDuration)
+         {
+             elapsed += Time.deltaTime;
 
-            float progress = Mathf.Clamp01(elapsed / shrinkDuration);
+             float progress = Mathf.Clamp01(elapsed / shrinkDuration);
 
-            transform.localScale = Vector3.Lerp(
-                startScale,
-                targetScale,
-                progress
-            );
+             transform.localScale = Vector3.Lerp(
+                 startScale,
+                 targetScale,
+                 progress
+             );
 
-            yield return null;
-        }
+             yield return null;
+         }
 
-        transform.localScale = targetScale;
-    }
+         transform.localScale = targetScale;
+     }
+    */
 }

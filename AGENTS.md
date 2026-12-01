@@ -2,7 +2,7 @@
 - Project name: NightmareHour
 - Unity version: Unity 6000.5.10f1
 - Active game object:
-  - Name: Floor Basement
-  - Tag: Untagged
+  - Name: Player XR Origin
+  - Tag: Player
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->

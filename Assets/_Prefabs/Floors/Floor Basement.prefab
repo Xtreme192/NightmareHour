@@ -1009,7 +1009,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   lowerDuration: 5
   shrinkDuration: 5
-  targetY: -0.36
+  targetY: -1.36
 --- !u!1 &8560566396805220760
 GameObject:
   m_ObjectHideFlags: 0
@@ -4741,7 +4741,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8305135303414755722, guid: bc684646dd4991241a59dd5e87319b48, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.96
+      value: -6.43
       objectReference: {fileID: 0}
     - target: {fileID: 8305135303414755722, guid: bc684646dd4991241a59dd5e87319b48, type: 3}
       propertyPath: m_LocalPosition.y
