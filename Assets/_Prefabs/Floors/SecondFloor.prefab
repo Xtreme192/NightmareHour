@@ -23437,7 +23437,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 65117bee9d4935f42881eb72e4ee2ba7, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 0.825
   m_Pitch: 1
   Loop: 0
@@ -29186,6 +29186,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5567165908412602969}
     m_Modifications:
+    - target: {fileID: 930523689388374189, guid: acf128315e00d014fbcb9cfc0f300e00, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 930523689388374189, guid: acf128315e00d014fbcb9cfc0f300e00, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

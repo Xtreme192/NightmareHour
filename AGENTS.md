@@ -8,7 +8,7 @@
   - Layers:
     - Default, TransparentFX, Ignore Raycast, Water, UI, XR Simulation
 - Active game object:
-  - Name: Table_A (1)
+  - Name: Adaptive Probe Volume
   - Tag: Untagged
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
