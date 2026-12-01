@@ -3527,7 +3527,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -7536,15 +7536,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.411
+      value: -4.331
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.179
+      value: -3.028
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.046
+      value: 1.514
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -22102,7 +22102,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1073339303
 MonoBehaviour:
   m_ObjectHideFlags: 0

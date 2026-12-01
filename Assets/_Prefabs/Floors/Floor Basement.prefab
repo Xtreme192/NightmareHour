@@ -1081,7 +1081,7 @@ PrefabInstance:
     - target: {fileID: 2375265663577064209, guid: 6a27524293c9c4a49860095f391638b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 3c76139626ab6f14f9754e99db3604df, type: 2}
+      objectReference: {fileID: 2100000, guid: cc710558eddfb6f41ad5f6272c3896a2, type: 2}
     - target: {fileID: 4092212429690484685, guid: 6a27524293c9c4a49860095f391638b2, type: 3}
       propertyPath: m_Name
       value: WallIn_C_columnhalf_large
