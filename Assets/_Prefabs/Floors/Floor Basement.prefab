@@ -7024,6 +7024,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -1504981713932161579, guid: 788d313d765ed714f9a3729e1b2e777d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3c76139626ab6f14f9754e99db3604df, type: 2}
     - target: {fileID: -927199367670048503, guid: 788d313d765ed714f9a3729e1b2e777d, type: 3}
       propertyPath: m_Name
       value: Pipe_3x_valve (3)
