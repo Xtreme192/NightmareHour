@@ -3619,7 +3619,7 @@ MonoBehaviour:
   version: 2
   globalVolume: 0
   mode: 1
-  size: {x: 48.37188, y: 12.011391, z: 24.267452}
+  size: {x: 48.371887, y: 12.01139, z: 24.267452}
   overrideRendererFilters: 0
   minRendererVolumeSize: 0.1
   objectLayerMask:
@@ -3657,7 +3657,7 @@ Transform:
   m_GameObject: {fileID: 169182977}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.8140583, y: 1.4943056, z: -6.197275}
+  m_LocalPosition: {x: 0.8140621, y: 1.4943051, z: -6.197275}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7562,7 +7562,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.028
+      value: 2.35
       objectReference: {fileID: 0}
     - target: {fileID: 6874195339202705984, guid: 6821ee55a82da6f4bb53d39dc5dbc76c, type: 3}
       propertyPath: m_LocalPosition.z

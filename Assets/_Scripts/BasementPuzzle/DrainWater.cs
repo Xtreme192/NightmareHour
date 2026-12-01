@@ -6,6 +6,7 @@ public class DrainWater : MonoBehaviour
     [SerializeField] float lowerDuration = 5f;
     [SerializeField] float shrinkDuration = 5f;
     [SerializeField] float targetY = -0.36f;
+    public AudioSource drain;
 
     public bool isDrained { get; private set; }
     bool draining;
@@ -21,6 +22,7 @@ public class DrainWater : MonoBehaviour
     IEnumerator DrainRoutine()
     {
         yield return StartCoroutine(LowerRoutine());
+        drain.Play();
        // yield return StartCoroutine(ShrinkRoutine());
         isDrained = true;
         draining = false;
