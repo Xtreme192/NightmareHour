@@ -54,6 +54,8 @@ namespace _Scripts
                 _audioSource.Play();
                 if(ghostPoints.Length > 0)
                     transform.position = ghostPoints[++_ghostAppearanceCount % ghostPoints.Length].position;
+                if (_player.transform.position.y < 2)
+                    transform.position = ghostPoints[4].position;
                 
                 _viewTolerance = 10.0f;
             }
