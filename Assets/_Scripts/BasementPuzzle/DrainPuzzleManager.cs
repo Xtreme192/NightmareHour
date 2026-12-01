@@ -31,7 +31,7 @@ public class DrainPuzzleManager : MonoBehaviour
     }
 
     public void ActivateDrain() {
-        if (!drainStarted) return;
+        if (drainStarted) return;
         if (!debrisCleared) return;
         drainWater.StartDraining();
         drainStarted = true;

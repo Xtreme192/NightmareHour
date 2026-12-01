@@ -18,7 +18,7 @@ public class RakeInteraction : MonoBehaviour
     {
         if (rakeGrab != null)
         {
-            rakeGrab.activated.AddListener(OnRakeActivated);
+          //  rakeGrab.activated.AddListener(OnRakeActivated);
         }
     }
 
@@ -26,15 +26,16 @@ public class RakeInteraction : MonoBehaviour
     {
         if (rakeGrab != null)
         {
-            rakeGrab.activated.RemoveListener(OnRakeActivated);
+           // rakeGrab.activated.RemoveListener(OnRakeActivated);
         }
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag(debrisZoneTag))
+        if (other.gameObject.CompareTag(debrisZoneTag))
         {
             isInDebrisZone = true;
+            puzzleManager.ClearDebris();
 
             Debug.Log("Rake entered debris zone.");
         }
@@ -50,7 +51,7 @@ public class RakeInteraction : MonoBehaviour
         }
     }
 
-    private void OnRakeActivated(
+  /*  private void OnRakeActivated(
         ActivateEventArgs args)
     {
         if (debrisAlreadyCleared) return;
@@ -71,9 +72,9 @@ public class RakeInteraction : MonoBehaviour
 
         debrisAlreadyCleared = true;
 
-        puzzleManager.ClearDebris();
+      
 
 
         Debug.Log("Rake successfully cleared debris!");
-    }
+    }*/
 }

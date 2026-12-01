@@ -1,30 +1,36 @@
-using System.Runtime.Serialization;
 using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
-using UnityEngine.XR.Interaction.Toolkit.Interactables;
-
 
 public class TriggerDraining : MonoBehaviour
 {
+    [Header("Puzzle Reference")]
     public DrainPuzzleManager PuzzleManager;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter(Collider other)
     {
-        
-    }
-    public void OnSelectEntered()
-    {
-        if (!PuzzleManager.debrisCleared)
+        // Only respond to the player.
+        if (!other.CompareTag("Player") &&
+            !other.transform.root.CompareTag("Player"))
         {
             return;
         }
-        PuzzleManager.ActivateDrain();
 
+        Debug.Log("Player entered the drainage trigger.");
+
+        if (PuzzleManager == null)
+        {
+            Debug.LogError("Drain Puzzle Manager is not assigned!");
+            return;
+        }
+
+        if (!PuzzleManager.debrisCleared)
+        {
+            Debug.Log("Clear debris first before activating drain.");
+            return;
+        }
+
+        Debug.Log("Trigger entered, activating drain.");
+
+        PuzzleManager.ActivateDrain();
     }
 }
+

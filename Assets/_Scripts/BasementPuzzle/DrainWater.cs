@@ -44,12 +44,26 @@ public class DrainWater : MonoBehaviour
 
     IEnumerator ShrinkRoutine()
     {
-        Vector3 startScale = transform.lossyScale;
-        for (float t = 0f; t < shrinkDuration; t += Time.deltaTime)
+        Vector3 startScale = transform.localScale;
+        Vector3 targetScale = Vector3.zero;
+
+        float elapsed = 0f;
+
+        while (elapsed < shrinkDuration)
         {
-            transform.localScale = Vector3.Scale(transform.localScale, Vector3.Lerp(Vector3.one, Vector3.zero, t / shrinkDuration));
+            elapsed += Time.deltaTime;
+
+            float progress = Mathf.Clamp01(elapsed / shrinkDuration);
+
+            transform.localScale = Vector3.Lerp(
+                startScale,
+                targetScale,
+                progress
+            );
+
             yield return null;
         }
-        //transform.lossyScale = Vector3.zero;
+
+        transform.localScale = targetScale;
     }
 }
