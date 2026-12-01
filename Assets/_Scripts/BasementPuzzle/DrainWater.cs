@@ -29,13 +29,21 @@ public class DrainWater : MonoBehaviour
     IEnumerator LowerRoutine()
     {
         float startY = transform.localPosition.y;
-        for (float t = 0f; t < lowerDuration; t += Time.deltaTime)
+        float elapsed = 0f;
+
+        while (elapsed < lowerDuration)
         {
+            elapsed += Time.deltaTime;
+
             Vector3 p = transform.localPosition;
-            p.y = Mathf.Lerp(startY, targetY, t / lowerDuration);
+            p.y = Mathf.Lerp(startY, targetY,
+                Mathf.Clamp01(elapsed / lowerDuration));
+
             transform.localPosition = p;
+
             yield return null;
         }
+
         Vector3 end = transform.localPosition;
         end.y = targetY;
         transform.localPosition = end;
