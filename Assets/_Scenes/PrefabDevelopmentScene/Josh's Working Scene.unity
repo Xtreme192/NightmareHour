@@ -577,7 +577,19 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_Activated.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
@@ -589,20 +601,40 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 942681952}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 942681952}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ToggleDoor
       objectReference: {fileID: 0}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ToggleDoor
       objectReference: {fileID: 0}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: _Scripts.DoorSimpleInteraction, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: _Scripts.DoorSimpleInteraction, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 1242112193176078732, guid: 88fcbea1144788e42bd5c24c9461ceca, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -1095,19 +1127,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.4916267
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.8708061
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1115,7 +1147,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 121.105
       objectReference: {fileID: 0}
     - target: {fileID: 5792169415411490836, guid: fe50c75c437b81444b9438dfc5cf0f51, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z

@@ -15,7 +15,7 @@ namespace _Scripts
         private bool _isTurnedOn = false;
         
         
-        private bool _flickerEventEnabled;
+        private bool _flickerEventEnabled = false;
         private float _flickerDuration;
         private Coroutine _flickerCoroutine;
      

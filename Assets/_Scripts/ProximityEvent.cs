@@ -7,8 +7,8 @@ namespace _Scripts
     {
         private void OnTriggerEnter(Collider other)
         {
-            if (other.gameObject.name == "Flashlight")
-                other.GetComponent<Flashlight>().StartFlicker(5);
+            if (other.CompareTag("Flashlight") || other.name == "Flashlight")
+                other.GetComponent<Flashlight>().ToggleFlashlight();
         }
     }
 }

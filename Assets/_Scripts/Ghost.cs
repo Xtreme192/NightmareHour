@@ -11,11 +11,12 @@ namespace _Scripts
         private Player _player;
         private Flashlight _flashlight;
         private GameObject _ghost;
+        private AudioSource _audioSource;
 
         private int _ghostAppearanceCount = -1;
         [SerializeField] private Transform[] ghostPoints;
 
-        private float _viewTolerance = 7.0f;
+        private float _viewTolerance = 4.7f;
 
         private float _distanceScalar = 1.0f;
 
@@ -29,6 +30,7 @@ namespace _Scripts
             _player = GameObject.FindGameObjectWithTag("Player").GetComponent<Player>();
             _flashlight = GameObject.Find("Flashlight").GetComponent<Flashlight>();
             _baseInteractable = GetComponent<XRBaseInteractable>();
+            _audioSource = GetComponent<AudioSource>();
             
         }
         
@@ -48,6 +50,8 @@ namespace _Scripts
             
             if (_viewTolerance <= 0.0f)
             {
+                _flashlight.ToggleFlashlight();
+                _audioSource.Play();
                 if(ghostPoints.Length > 0)
                     transform.position = ghostPoints[++_ghostAppearanceCount % ghostPoints.Length].position;
                 

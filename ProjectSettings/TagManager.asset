@@ -12,6 +12,7 @@ TagManager:
   - Crowbar
   - Rake
   - DebrisZone
+  - Flashlight
   layers:
   - Default
   - TransparentFX
